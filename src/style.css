@@ -1,0 +1,30 @@
+:root {
+  --brown-frog: url(./assets/brown-frog.svg);
+  --green-frog: url(./assets/green-frog.svg);
+  --bg: url(./assets/brown.d4a5fe34.png);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+board {
+  display: grid;
+  background-image: var(--bg);
+  background-size: cover;
+
+  clip-path: inset(3px); /* optional to hide outer borders */
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.white {
+  background-image: var(--brown-frog);
+  background-size: cover;
+}
+.black {
+  background-image: var(--green-frog);
+  background-size: cover;
+}
