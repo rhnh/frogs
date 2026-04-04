@@ -1,6 +1,6 @@
 import {render} from "./render"
 import type {Pieces} from "./types"
-import "./style.css"
+
 import type {State} from "./types"
 import {memo} from "./utils"
 import {events} from "./events"
