@@ -27,6 +27,7 @@ export interface State {
     key: Key
     el: HTMLElement
     isDragging: boolean
+    possibleMoves: Key[]
   }
   turn: Color
 }

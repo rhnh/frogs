@@ -1,8 +1,8 @@
 import type {State} from "./types"
-import {Box, isEmpty, keyToPosition} from "./utils"
+import {Box, isEmptyObject, keyToPosition} from "./utils"
 
 export const renderBase = (state: State): State => {
-  if (!state || isEmpty(state)) {
+  if (!state || isEmptyObject(state)) {
     throw new Error("Invalid state")
   }
   let container
@@ -37,15 +37,16 @@ export const renderSquare = (state: State): State => {
 
       const width = `${bounds().width / 8}px`
       const height = width
-
       const p = keyToPosition(k)
       piece.style.gridColumn = `${p[0]}`
       piece.style.gridRow = `${p[1]}`
+
+      piece.id = `key-${k}`
+      piece.classList.add("squares")
+      piece.classList.add(`key-${k}`)
       if (v == "black") {
-        piece.style.transform = `scaleY(1)`
         piece.classList.add("black")
       } else if (v === "white") {
-        piece.style.transform = `scaleY(-1)`
         piece.classList.add("white")
       } else {
         piece.classList.add("square")

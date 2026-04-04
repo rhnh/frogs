@@ -1,5 +1,6 @@
 :root {
   --brown-frog: url(./assets/brown-frog.svg);
+  --foot: url(./assets/frog-foot-svgrepo-com.svg);
   --green-frog: url(./assets/green-frog.svg);
   --bg: url(./assets/brown.d4a5fe34.png);
 }
@@ -23,8 +24,25 @@ board {
 .white {
   background-image: var(--brown-frog);
   background-size: cover;
+  transform: scaleY(-1);
 }
 .black {
   background-image: var(--green-frog);
   background-size: cover;
+}
+.highlight {
+  background-image: var(--foot);
+  background-size: cover;
+  background-size: 60%;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.4;
+}
+
+.moving-white {
+  background-color: brown;
+}
+
+.moving-black {
+  background-color: green;
 }
